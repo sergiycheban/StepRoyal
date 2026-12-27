@@ -252,7 +252,7 @@ window.SITE_TRANSLATIONS = {
 
         socials: {
             telegramLabel: "Telegram",
-            telegramHref: "https://t.me/Virus_OI3",
+            telegramHref: "https://t.me/Virus_o13",
 
             viberLabel: "Viber",
             viberHref: "viber://chat?number=%2B380984618166",
@@ -295,7 +295,7 @@ window.SITE_TRANSLATIONS = {
         emailHref: "mailto:stepan198686@gmail.com",
 
         telegramLabel: "Telegram",
-        telegramHref: "https://t.me/Virus_OI3",
+        telegramHref: "https://t.me/Virus_o13",
 
         viberLabel: "Viber",
         viberHref: "viber://chat?number=%2B380984618166",
