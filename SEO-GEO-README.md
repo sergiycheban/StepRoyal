@@ -54,7 +54,7 @@ After deployment:
 
 ## Important pricing note
 
-The existing six public prices and the generic calculator formula are not mathematically identical. For accuracy, this build does not derive new public route prices from that formula. New route pages use a quote-on-request message until actual commercial prices are supplied.
+The six published EUR prices remain unchanged. Other currencies are indicative whole-unit conversions using the National Bank of Moldova official rates for 2026-12-27 (MDL per unit: EUR 20.0813, USD 18.8010, UAH 0.4180, MDL 1): https://www.bnm.md/ro/content/ratele-de-schimb. Update the rate date, common rate data, static homepage prices and localized descriptions together. New route pages use a quote-on-request message until actual commercial prices are supplied.
 
 ## Contact data
 
@@ -66,6 +66,7 @@ Run:
 
 ```bash
 python scripts/validate_site.py
+node scripts/pricing.test.cjs
 ```
 
 The validator checks the expected 93 indexable pages, canonical uniqueness and existence, reciprocal language targets, JSON-LD validity, sitemap/canonical consistency and broken local resources.

@@ -1,95 +1,83 @@
-window.SITE_POPULAR_DESTINATIONS = {
-    currencies: {
-        USD: { symbol: "$" },
-        EUR: { symbol: "€" },
-        UAH: { symbol: "грн" },
-        MDL: { symbol: "лей" }
-    },
+(function () {
+    const mdlPerUnit = { EUR: 20.0813, USD: 18.8010, UAH: 0.4180, MDL: 1 };
+    const exchangeRateDate = "2026-12-27";
+    const destinations = {
+        currencies: {
+            USD: { symbol: "$" },
+            EUR: { symbol: "€" },
+            UAH: { symbol: "грн" },
+            MDL: { symbol: "лей" }
+        },
 
-    items: [
-        {
-            slug: "chisinau-odessa",
-            route: {
-                ru: "Кишинев - Одесса",
-                ua: "Кишинів - Одеса",
-                en: "Chisinau - Odesa"
+        items: [
+            {
+                slug: "chisinau-odessa",
+                route: {
+                    ru: "Кишинев - Одесса",
+                    ua: "Кишинів - Одеса",
+                    en: "Chisinau - Odesa"
+                },
+                priceEur: 140
             },
-            prices: [
-                { currency: "USD", amount: 160 },
-                { currency: "EUR", amount: 140 },
-                { currency: "UAH", amount: 7000 },
-                { currency: "MDL", amount: 2800 }
-            ]
-        },
-        {
-            slug: "chisinau-kiev",
-            route: {
-                ru: "Кишинев - Киев",
-                ua: "Кишинів - Київ",
-                en: "Chisinau - Kyiv"
+            {
+                slug: "chisinau-kiev",
+                route: {
+                    ru: "Кишинев - Киев",
+                    ua: "Кишинів - Київ",
+                    en: "Chisinau - Kyiv"
+                },
+                priceEur: 385
             },
-            prices: [
-                { currency: "USD", amount: 440 },
-                { currency: "EUR", amount: 385 },
-                { currency: "UAH", amount: 19400 },
-                { currency: "MDL", amount: 7750 }
-            ]
-        },
-        {
-            slug: "chisinau-dnepr",
-            route: {
-                ru: "Кишинев - Днепр",
-                ua: "Кишинів - Дніпро",
-                en: "Chisinau - Dnipro"
+            {
+                slug: "chisinau-dnepr",
+                route: {
+                    ru: "Кишинев - Днепр",
+                    ua: "Кишинів - Дніпро",
+                    en: "Chisinau - Dnipro"
+                },
+                priceEur: 430
             },
-            prices: [
-                { currency: "USD", amount: 490 },
-                { currency: "EUR", amount: 430 },
-                { currency: "UAH", amount: 21600 },
-                { currency: "MDL", amount: 8650 }
-            ]
-        },
-        {
-            slug: "odessa-kiev",
-            route: {
-                ru: "Одесса - Киев",
-                ua: "Одеса - Київ",
-                en: "Odesa - Kyiv"
+            {
+                slug: "odessa-kiev",
+                route: {
+                    ru: "Одесса - Киев",
+                    ua: "Одеса - Київ",
+                    en: "Odesa - Kyiv"
+                },
+                priceEur: 255
             },
-            prices: [
-                { currency: "USD", amount: 290 },
-                { currency: "EUR", amount: 255 },
-                { currency: "UAH", amount: 12800 },
-                { currency: "MDL", amount: 5100 }
-            ]
-        },
-        {
-            slug: "odessa-dnepr",
-            route: {
-                ru: "Одесса - Днепр",
-                ua: "Одеса - Дніпро",
-                en: "Odesa - Dnipro"
+            {
+                slug: "odessa-dnepr",
+                route: {
+                    ru: "Одесса - Днепр",
+                    ua: "Одеса - Дніпро",
+                    en: "Odesa - Dnipro"
+                },
+                priceEur: 255
             },
-            prices: [
-                { currency: "USD", amount: 290 },
-                { currency: "EUR", amount: 255 },
-                { currency: "UAH", amount: 12800 },
-                { currency: "MDL", amount: 5100 }
-            ]
-        },
-        {
-            slug: "odessa-nikolaev",
-            route: {
-                ru: "Одесса - Николаев",
-                ua: "Одеса - Миколаїв",
-                en: "Odesa - Mykolaiv"
-            },
-            prices: [
-                { currency: "USD", amount: 100 },
-                { currency: "EUR", amount: 85 },
-                { currency: "UAH", amount: 4400 },
-                { currency: "MDL", amount: 1800 }
-            ]
-        }
-    ]
-};
+            {
+                slug: "odessa-nikolaev",
+                route: {
+                    ru: "Одесса - Николаев",
+                    ua: "Одеса - Миколаїв",
+                    en: "Odesa - Mykolaiv"
+                },
+                priceEur: 85
+            }
+        ]
+    };
+
+    // EUR is the source of truth; other amounts are indicative whole-unit conversions.
+    window.SITE_POPULAR_DESTINATIONS = {
+        exchangeRateDate,
+        mdlPerUnit,
+        currencies: destinations.currencies,
+        items: destinations.items.map(item => ({
+            ...item,
+            prices: ["EUR", "USD", "UAH", "MDL"].map(currency => ({
+                currency,
+                amount: Math.round(item.priceEur * mdlPerUnit.EUR / mdlPerUnit[currency])
+            }))
+        }))
+    };
+})();

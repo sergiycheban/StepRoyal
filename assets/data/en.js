@@ -7,8 +7,6 @@ window.SITE_TRANSLATIONS = {
     nav: {
         home: "Home",
         about: "About Us",
-        pricing: "Pricing",
-        calculator: "Calculator",
         howItWorks: "How It Works",
         faq: "FAQ",
         contact: "Contact",
@@ -74,33 +72,6 @@ window.SITE_TRANSLATIONS = {
         }
     },
 
-    pricing: {
-        badge: "Pricing",
-        title: "Transparent Prices with No Surprises",
-        description: "The cost depends on the route and vehicle class. You can find out the exact price in our calculator.",
-
-        plan1: {
-            title: "Comfort",
-            text: "Comfortable passenger cars for daily, intercity, and international trips.",
-            suffix: "/ km",
-            cta: "Calculate Price"
-        },
-
-        plan2: {
-            title: "Minibus",
-            text: "Spacious transport for families, small groups, and trips with a large amount of luggage.",
-            suffix: "/ km",
-            cta: "Calculate Price"
-        },
-
-        plan3: {
-            title: "Business",
-            text: "Higher-class vehicles for those who value silence, space, and a higher level of comfort on the road.",
-            suffix: "/ km",
-            cta: "Calculate Price"
-        },
-    },
-
     fleet: {
         badge: "Fleet",
         title: "Vehicles for comfortable trips",
@@ -116,37 +87,6 @@ window.SITE_TRANSLATIONS = {
             comfort: "Comfort class car",
             minivan: "Minivan or bus",
             business: "Business class car"
-        }
-    },
-
-    calculator: {
-        badge: "Calculator",
-        title: "Calculate the Estimated Cost of Your Trip",
-        description: "Enter the distance, number of borders, and vehicle class. The calculator will show the approximate trip cost.",
-
-        distanceLabel: "Distance",
-        distanceUnit: "km",
-
-        bordersLabel: "Number of Borders",
-
-        transportLabel: "Vehicle Class",
-        transport: {
-            comfort: "Comfort",
-            business: "Business",
-            minivan: "Minibus"
-        },
-
-        currencyLabel: "Currency",
-
-        open: "Calculate Price",
-        calculate: "Calculate",
-        contact: "Contact Us",
-
-        resultTitle: "Estimated Cost",
-        resultNote: "This is an approximate price. For a more accurate quote, please contact us.",
-        details: {
-            ratePerKm: "Rate per 1 km",
-            borderFee: "Extra charge per 1 border"
         }
     },
 
@@ -200,7 +140,7 @@ window.SITE_TRANSLATIONS = {
     popularDestinations: {
         badge: "Popular Routes",
         title: "Most Frequent Destinations",
-        description: "Current estimated prices for popular routes. You can get the exact price by contacting us."
+        description: "Estimated prices for popular routes. USD, UAH and MDL amounts are converted using the National Bank of Moldova exchange rates for 27 December 2026. Contact us for an exact quote."
     },
 
     faq: {
@@ -213,7 +153,7 @@ window.SITE_TRANSLATIONS = {
         items: {
             0: {
                 question: "How can I find out the trip cost?",
-                answer: "The calculator shows an estimated cost. The final price is confirmed before booking after the route and trip details are clarified."
+                answer: "Contact us for an exact quote. The final price is confirmed before booking once the route and trip details are clarified."
             },
             1: {
                 question: "How does payment work?",
@@ -252,7 +192,7 @@ window.SITE_TRANSLATIONS = {
 
         socials: {
             telegramLabel: "Telegram",
-            telegramHref: "https://t.me/Virus_OI3",
+            telegramHref: "https://t.me/Virus_o13",
 
             viberLabel: "Viber",
             viberHref: "viber://chat?number=%2B380984618166",
@@ -295,7 +235,7 @@ window.SITE_TRANSLATIONS = {
         emailHref: "mailto:stepan198686@gmail.com",
 
         telegramLabel: "Telegram",
-        telegramHref: "https://t.me/Virus_OI3",
+        telegramHref: "https://t.me/Virus_o13",
 
         viberLabel: "Viber",
         viberHref: "viber://chat?number=%2B380984618166",

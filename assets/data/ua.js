@@ -7,8 +7,6 @@ window.SITE_TRANSLATIONS = {
     nav: {
         home: "Головна",
         about: "Про нас",
-        pricing: "Ціни",
-        calculator: "Калькулятор",
         howItWorks: "Як це працює",
         faq: "Поширені запитання",
         contact: "Контакти",
@@ -74,33 +72,6 @@ window.SITE_TRANSLATIONS = {
         }
     },
 
-    pricing: {
-        badge: "Ціни",
-        title: "Прозорі ціни без сюрпризів",
-        description: "Вартість залежить від маршруту та класу автомобіля. Точну ціну ви можете дізнатися в нашому калькуляторі.",
-
-        plan1: {
-            title: "Комфорт",
-            text: "Комфортні легкові автомобілі для щоденних, міжміських та міжнародних поїздок.",
-            suffix: "/ км",
-            cta: "Розрахувати вартість"
-        },
-
-        plan2: {
-            title: "Мікроавтобус",
-            text: "Просторий транспорт для сімей, невеликих груп та поїздок із великою кількістю багажу.",
-            suffix: "/ км",
-            cta: "Розрахувати вартість"
-        },
-
-        plan3: {
-            title: "Бізнес",
-            text: "Автомобілі вищого класу для тих, хто цінує тишу, простір і підвищений рівень комфорту в дорозі.",
-            suffix: "/ км",
-            cta: "Розрахувати вартість"
-        },
-    },
-
     fleet: {
         badge: "Автопарк",
         title: "Автомобілі для комфортних поїздок",
@@ -116,37 +87,6 @@ window.SITE_TRANSLATIONS = {
             comfort: "Автомобіль класу комфорт",
             minivan: "Мінівен або бус",
             business: "Автомобіль бізнес-класу"
-        }
-    },
-
-    calculator: {
-        badge: "Калькулятор",
-        title: "Розрахуйте приблизну вартість поїздки",
-        description: "Вкажіть відстань, кількість кордонів і клас транспорту. Калькулятор покаже орієнтовну вартість поїздки.",
-
-        distanceLabel: "Відстань",
-        distanceUnit: "км",
-
-        bordersLabel: "Кількість кордонів",
-
-        transportLabel: "Клас транспорту",
-        transport: {
-            comfort: "Комфорт",
-            business: "Бізнес",
-            minivan: "Мікроавтобус"
-        },
-
-        currencyLabel: "Валюта",
-
-        open: "Розрахувати вартість",
-        calculate: "Розрахувати",
-        contact: "Зв'язатися з нами",
-
-        resultTitle: "Орієнтовна вартість",
-        resultNote: "Це орієнтовна вартість. Для точнішого розрахунку зв’яжіться з нами.",
-        details: {
-            ratePerKm: "Тариф за 1 км",
-            borderFee: "Доплата за 1 кордон"
         }
     },
 
@@ -200,7 +140,7 @@ window.SITE_TRANSLATIONS = {
     popularDestinations: {
         badge: "Популярні маршрути",
         title: "Найчастіші напрямки",
-        description: "Актуальні орієнтовні ціни на популярні напрямки. Точну вартість ви можете дізнатися, зв’язавшись з нами."
+        description: "Орієнтовні ціни на популярні напрямки. Суми в USD, UAH та MDL перераховано за курсом НБМ на 27.12.2026. Точну вартість уточнюйте у нас."
     },
 
     faq: {
@@ -213,7 +153,7 @@ window.SITE_TRANSLATIONS = {
         items: {
             0: {
                 question: "Як дізнатися вартість поїздки?",
-                answer: "Калькулятор показує орієнтовну вартість. Фінальна ціна підтверджується до бронювання після уточнення маршруту та умов поїздки."
+                answer: "Зв’яжіться з нами, щоб дізнатися точну вартість. Фінальна ціна підтверджується до бронювання після уточнення маршруту та умов поїздки."
             },
             1: {
                 question: "Як відбувається оплата?",
@@ -252,7 +192,7 @@ window.SITE_TRANSLATIONS = {
 
         socials: {
             telegramLabel: "Telegram",
-            telegramHref: "https://t.me/Virus_OI3",
+            telegramHref: "https://t.me/Virus_o13",
 
             viberLabel: "Viber",
             viberHref: "viber://chat?number=%2B380984618166",
@@ -295,7 +235,7 @@ window.SITE_TRANSLATIONS = {
         emailHref: "mailto:stepan198686@gmail.com",
 
         telegramLabel: "Telegram",
-        telegramHref: "https://t.me/Virus_OI3",
+        telegramHref: "https://t.me/Virus_o13",
 
         viberLabel: "Viber",
         viberHref: "viber://chat?number=%2B380984618166",
