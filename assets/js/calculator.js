@@ -87,7 +87,7 @@
             bordersValue.textContent = bordersRange.value;
         }
 
-        function calculate() {
+        function calculate(trackInteraction = false) {
             const distance = Number(distanceRange.value);
             const borders = Number(bordersRange.value);
             const transport = transportSelect.value;
@@ -106,11 +106,20 @@
             resultPrice.textContent = formatPrice(total, currency, config.currencyMeta);
             resultRate.textContent = formatPrice(ratePerKm, currency, config.currencyMeta);
             resultBorderFee.textContent = formatPrice(borderFee, currency, config.currencyMeta);
+
+            if (trackInteraction) {
+                window.StepRoyalAnalytics?.track('calculator_used', {
+                    distance_km: distance,
+                    border_count: borders,
+                    transport_type: transport,
+                    currency: currency
+                });
+            }
         }
 
         distanceRange.addEventListener("input", syncValues);
         bordersRange.addEventListener("input", syncValues);
-        calculateButton.addEventListener("click", calculate);
+        calculateButton.addEventListener("click", () => calculate(true));
 
         if (contactButton) {
             contactButton.addEventListener("click", function (event) {
